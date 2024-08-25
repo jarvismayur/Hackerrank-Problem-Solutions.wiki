@@ -37,7 +37,7 @@ The repository is organized into several categories, each representing a topic o
 
 ### Directory Layout
 
-\`\`\`plaintext
+```plaintext
 Hackerrank-Python-Solutions/
 │
 ├── Algorithms/
@@ -57,7 +57,7 @@ Hackerrank-Python-Solutions/
 │
 ├── README.md
 └── requirements.txt
-\`\`\`
+```
 
 ### File Naming
 
@@ -81,22 +81,22 @@ Follow these steps to get a local copy of the repository:
 
 1. **Clone the repository:**
 
-   \`\`\`bash
+   ```bash
    git clone https://github.com/jarvismayur/Hackerrank-Python-Solutions.git
    cd Hackerrank-Python-Solutions
-   \`\`\`
+   ```
 
 2. **Install dependencies (if any):**
 
-   \`\`\`bash
+   ```bash
    pip install -r requirements.txt
-   \`\`\`
+   ```
 
 3. **Run a solution:**
 
-   \`\`\`bash
+   ```bash
    python Algorithms/ProblemName1.py
-   \`\`\`
+   ```
 
 ---
 
@@ -107,18 +107,18 @@ Contributions are what make the open-source community such an amazing place to l
 ### How to Contribute
 
 1. **Fork the Project:**
-   - Click the \`Fork\` button at the top right of the repository page.
+   - Click the `Fork` button at the top right of the repository page.
 
 2. **Create a Feature Branch:**
    - Create your branch with a descriptive name.
-   - Example: \`git checkout -b feature/AddNewSolution\`
+   - Example: `git checkout -b feature/AddNewSolution`
 
 3. **Commit Your Changes:**
    - Write clear, concise commit messages.
-   - Example: \`git commit -m 'Added solution for ProblemName'\`
+   - Example: `git commit -m 'Added solution for ProblemName'`
 
 4. **Push to the Branch:**
-   - \`git push origin feature/AddNewSolution\`
+   - `git push origin feature/AddNewSolution`
 
 5. **Open a Pull Request:**
    - Navigate to the original repository on GitHub and open a pull request.
